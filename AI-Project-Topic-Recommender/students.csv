@@ -1,0 +1,9 @@
+Student_ID,Name,Skills,Domain,Experience
+S001,Rahul,"Python, Machine Learning, SQL",AI,Intermediate
+S002,Priya,"Java, HTML, CSS, JavaScript",Web,Beginner
+S003,Amit,"Python, Data Analysis, Pandas",Data Science,Intermediate
+S004,Sneha,"Flutter, Firebase, Dart",Mobile,Beginner
+S005,Arjun,"Python, Deep Learning, TensorFlow",AI,Advanced
+S006,Navya,"Python, Machine Learning, Pandas, SQL",AI,Intermediate
+S007,Keerthi,"React, Node.js, MongoDB",Web,Intermediate
+S008,Vikram,"Android, Kotlin, Firebase",Mobile,Intermediate

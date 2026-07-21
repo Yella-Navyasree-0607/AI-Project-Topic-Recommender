@@ -1,0 +1,16 @@
+Project_ID,Project_Title,Domain,Skills_Required,Difficulty
+P001,AI Chatbot,AI,"Python, NLP, Machine Learning",Intermediate
+P002,Face Recognition Attendance System,AI,"Python, OpenCV, Machine Learning",Advanced
+P003,Movie Recommendation System,AI,"Python, Machine Learning, Pandas",Intermediate
+P004,Spam Email Classifier,AI,"Python, NLP, Scikit-learn",Intermediate
+P005,Portfolio Website,Web,"HTML, CSS, JavaScript",Beginner
+P006,E-Commerce Website,Web,"HTML, CSS, JavaScript, React",Intermediate
+P007,Online Quiz System,Web,"PHP, MySQL, JavaScript",Intermediate
+P008,Library Management System,Web,"Java, SQL",Beginner
+P009,Expense Tracker App,Mobile,"Flutter, Firebase",Intermediate
+P010,Weather App,Mobile,"Flutter, API",Beginner
+P011,Student Attendance App,Mobile,"Flutter, Firebase",Intermediate
+P012,Notes App,Mobile,"Android, Kotlin",Beginner
+P013,Sales Prediction System,Data Science,"Python, Pandas, Machine Learning",Intermediate
+P014,Customer Segmentation,Data Science,"Python, Scikit-learn",Advanced
+P015,Stock Price Prediction,Data Science,"Python, TensorFlow, Pandas",Advanced

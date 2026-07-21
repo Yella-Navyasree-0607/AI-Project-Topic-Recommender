@@ -1,0 +1,6 @@
+Project_ID,Project_Title,Domain,Skills_Required,Difficulty,Similarity Score
+P003,Movie Recommendation System,AI,"Python, Machine Learning, Pandas",Intermediate,0.6198408116645383
+P013,Sales Prediction System,Data Science,"Python, Pandas, Machine Learning",Intermediate,0.6198408116645383
+P001,AI Chatbot,AI,"Python, NLP, Machine Learning",Intermediate,0.5961005821907003
+P002,Face Recognition Attendance System,AI,"Python, OpenCV, Machine Learning",Advanced,0.5631613003253619
+P008,Library Management System,Web,"Java, SQL",Beginner,0.46735355977816107
